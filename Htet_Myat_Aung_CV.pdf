@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3589 >>
+stream
+0.06 0.10 0.17 rg 0 710 595 132 re f
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 787 Tm (HTET MYAT AUNG) Tj ET
+0.15 0.83 0.70 rg BT /F2 13 Tf 1 0 0 1 42 760 Tm (FULL-STACK DEVELOPER) Tj ET
+1 1 1 rg BT /F1 11 Tf 1 0 0 1 42 736 Tm (Bangkok, Thailand | htet.myat.aung.tech@gmail.com) Tj ET
+1 1 1 rg BT /F1 10 Tf 1 0 0 1 42 720 Tm (aungmyathtet123.github.io) Tj ET
+0.02 0.42 0.36 rg BT /F2 12 Tf 1 0 0 1 42 685 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.76 0.82 0.83 RG 42 676 m 553 676 l S
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 657 Tm (Full-stack developer with 4+ years of hands-on experience building web applications,) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 642 Tm (e-commerce systems and business tools using PHP, Laravel, Vue.js and MySQL.) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 627 Tm (Open to software development opportunities in Bangkok and remote teams.) Tj ET
+0.02 0.42 0.36 rg BT /F2 12 Tf 1 0 0 1 42 602 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.76 0.82 0.83 RG 42 593 m 553 593 l S
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 574 Tm (Web Developer | Chanjao Company | Apr 2023 - Oct 2026) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 559 Tm (Developed and maintained full-stack applications and e-commerce workflows;) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 544 Tm (integrated APIs and supported production troubleshooting, database performance) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 529 Tm (and deployments.) Tj ET
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 508 Tm (Junior Web Developer | Secret Code Company | Feb 2021 - Mar 2022) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 493 Tm (Built responsive PHP and Laravel websites, implemented frontend designs and) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 478 Tm (maintained database-driven applications.) Tj ET
+0.02 0.42 0.36 rg BT /F2 12 Tf 1 0 0 1 42 453 Tm (SELECTED PROJECTS) Tj ET
+0.76 0.82 0.83 RG 42 444 m 553 444 l S
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 425 Tm (XPXCON Company Directory - xpxcon.com) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 410 Tm (Company directory, access controls, billing and customer support integrations.) Tj ET
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 395 Tm (MySkinRecipes - myskinrecipes.com) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 380 Tm (E-commerce platform: product, cart, checkout and back-office features.) Tj ET
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 365 Tm (FindMYShade - myskinrecipes.org/findmyshade/) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 350 Tm (Interactive shade selection and product discovery.) Tj ET
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 335 Tm (Visamapp - visamapp.com) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 320 Tm (Candidate profiles, application tracking and document workflows.) Tj ET
+0.02 0.42 0.36 rg BT /F2 12 Tf 1 0 0 1 42 295 Tm (TECHNICAL SKILLS) Tj ET
+0.76 0.82 0.83 RG 42 286 m 553 286 l S
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 267 Tm (PHP, Laravel, Symfony, Vue.js, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 252 Tm (MySQL, MongoDB, REST APIs, Git, Docker, Linux, Nginx, AWS EC2 and S3) Tj ET
+0.02 0.42 0.36 rg BT /F2 12 Tf 1 0 0 1 42 227 Tm (EDUCATION & LANGUAGES) Tj ET
+0.76 0.82 0.83 RG 42 218 m 553 218 l S
+0.12 0.17 0.24 rg BT /F2 10 Tf 1 0 0 1 42 199 Tm (University of Computer Studies, Monywa | 2015 - 2020) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 184 Tm (Computer Science / Software Engineering) Tj ET
+0.12 0.17 0.24 rg BT /F1 10 Tf 1 0 0 1 42 169 Tm (Myanmar \(Burmese\): Native | English: Working proficiency) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4036
+%%EOF
